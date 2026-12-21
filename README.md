@@ -14,9 +14,9 @@ iOS and web, in English and Brazilian Portuguese. Designed and built alone by Ed
 
 <table>
   <tr>
-    <td><img src="images/01-today.jpg" width="250" alt="Today screen with the day's planned workout, the week and habits"></td>
-    <td><img src="images/02-session.jpg" width="250" alt="Workout in progress: a timed rounds block with reps, load and time per round"></td>
-    <td><img src="images/03-hyrox.jpg" width="250" alt="HYROX race prediction with goal, range and where time is lost"></td>
+    <td><img src="images/01-today.jpg" width="250" alt="Today screen with the day's planned workout, a how-are-you check-in, the week and habits"></td>
+    <td><img src="images/02-program.jpg" width="250" alt="An eight-week HYROX program in its third week, with today's session and the week's plan"></td>
+    <td><img src="images/03-session.jpg" width="250" alt="Workout in progress: a timed rounds block with reps, load and time per round"></td>
   </tr>
 </table>
 
@@ -104,7 +104,7 @@ stay the same.
 A demo mode renders every screen with seeded data and no account. The gate exports it
 to the web, photographs each screen at 375 and 320 pixels wide and fails when a word gets split across two
 lines, which matters in an app that ships in two languages with very different word lengths. The
-screenshots in this README come from it.
+App Store screenshots in this README are built from it.
 
 ---
 
@@ -152,10 +152,15 @@ Each one is recorded as an ADR in the private repository.
 
 <table>
   <tr>
-    <td><img src="images/04-program.jpg" width="190" alt="An eight-week HYROX program in progress"></td>
-    <td><img src="images/05-load.jpg" width="190" alt="Weekly summary with streak and hybrid load"></td>
-    <td><img src="images/06-running.jpg" width="190" alt="A 5K running plan that suggests paces from a recent run"></td>
-    <td><img src="images/07-health.jpg" width="190" alt="Apple Health and Apple Watch settings"></td>
+    <td><img src="images/04-hyrox.jpg" width="190" alt="HYROX race prediction with goal, range and where time is lost"></td>
+    <td><img src="images/05-weekly-summary.jpg" width="190" alt="Weekly summary with streak, sessions, volume and hybrid load"></td>
+    <td><img src="images/06-sets-per-muscle.jpg" width="190" alt="Sets per muscle this week against a target range"></td>
+    <td><img src="images/07-workout-done.jpg" width="190" alt="Workout summary with duration, volume, new records and heart rate zones"></td>
+  </tr>
+  <tr>
+    <td><img src="images/08-records.jpg" width="190" alt="Personal records for lifts, runs and blocks, with the date each was set"></td>
+    <td><img src="images/09-running-plan.jpg" width="190" alt="A 5K running plan that offers to set paces from a recent run"></td>
+    <td><img src="images/10-apple-health.jpg" width="190" alt="Apple Health and Apple Watch settings"></td>
   </tr>
 </table>
 
